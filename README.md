@@ -43,7 +43,6 @@ I'm curious about **everything** in IT. I pick a topic, dive in, and turn what I
 | 🛠️ | **Build** | Turn it into a mini project |
 | 🔁 | **Repeat** | On to the next idea ♡ |
 
-</div>
 <br/>
 
 ## 🎀 Tech Corner
@@ -74,12 +73,14 @@ I'm curious about **everything** in IT. I pick a topic, dive in, and turn what I
 | 🐘 **PHP + MySQL (PDO)** | Connecting to a database safely | [E-Stock-Pro](https://github.com/fatimazahrajin-06/E-Stock-Pro) |
 | 📐 **H3: Hexagonal Hierarchical Geospatial Indexing System** | Splitting the map into hexagon cells to group and search locations fast | *coming soon* ✨ |
 
+</div>
 
-<br/>
+<br>
+
+<div align="center">
 
 ## 📊 GitHub Activity
 
-<div align="center">
 
 <table>
 <tr>

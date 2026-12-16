@@ -96,7 +96,9 @@ I'm curious about **everything** in IT. I pick a topic, dive in, and turn what I
 
 <div align="center">
 
-*♡ Always curious. Always learning. Always building. ♡*
+<p>
+ > Thanks for visiting my profile! ✨
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:F4A6C0,50:3a1a2b,100:0d0d0d" width="100%"/>
 

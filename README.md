@@ -21,7 +21,9 @@
 
 <br/>
 
-## 🖤 About Me
+<div align="center">
+ 
+  **🖤 About Me**
 
 Hi! I'm **JIN** 🎀, an Applied Computer Science student at FSSM, Morocco 🇲🇦
 
@@ -41,6 +43,7 @@ I'm curious about **everything** in IT. I pick a topic, dive in, and turn what I
 | 🛠️ | **Build** | Turn it into a mini project |
 | 🔁 | **Repeat** | On to the next idea ♡ |
 
+</div>
 <br/>
 
 ## 🎀 Tech Corner

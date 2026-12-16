@@ -95,14 +95,12 @@ I'm curious about **everything** in IT. I pick a topic, dive in, and turn what I
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="400" align="center">
-
 <div align="center">
 
 <p>
  > Thanks for visiting my profile! ✨
 </p>
-
+<img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="400">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:F4A6C0,50:3a1a2b,100:0d0d0d" width="100%"/>
 
 </div>

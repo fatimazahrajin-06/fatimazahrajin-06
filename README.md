@@ -13,10 +13,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=F4A6C0"/>
 </a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=fatimazahrajin-06&label=Visitors&color=F4A6C0&labelColor=0d0d0d&style=flat-square"/>
-
+<br/>
 </div>
 
 <br/>
@@ -75,7 +72,7 @@ I'm curious about **everything** in IT. I pick a topic, dive in, and turn what I
 
 </div>
 
-<br>
+<br/>
 
 <div align="center">
 

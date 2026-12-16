@@ -4,6 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=FF8FB8&center=true&vCenter=true&width=520&lines=Applied+Computer+Science+Student;Curious+about+everything+IT;Learn+%7C+Explore+%7C+Build;Dream+big,+be+kind,+stay+happy" alt="Typing SVG"/>
 
+<img src="https://user-images.githubusercontent.com/74038190/212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba.gif" width="500">
 <br/><br/>
 
 <a href="https://github.com/fatimazahrajin-06">
@@ -94,7 +95,7 @@ I'm curious about **everything** in IT. I pick a topic, dive in, and turn what I
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="400">
+<img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="400" align="center">
 
 <div align="center">
 

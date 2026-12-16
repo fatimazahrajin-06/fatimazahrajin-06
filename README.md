@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d0d0d,100:F4A6C0&text=JIN&fontSize=72&fontColor=FFC1D9&desc=Building,%20Learning%20and%20Exploring%20Technology&descSize=18&descColor=FFFFFF&descAlignY=62" width="100%"/>
+<<img src="https://capsule-render.vercel.app/api?type=soft&height=220&color=0:0d0d0d,100:F4A6C0&text=JIN&fontSize=70&fontColor=FFC1D9&animation=twinkling&desc=Building%2C%20Learning%20%26%20Exploring%20Technology&descSize=17&descColor=FFFFFF&descAlignY=72" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=FF8FB8&center=true&vCenter=true&width=520&lines=Applied+Computer+Science+Student;Curious+about+everything+IT;Learn+%7C+Explore+%7C+Build;Dream+big,+be+kind,+stay+happy" alt="Typing SVG"/>
 

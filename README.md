@@ -94,6 +94,8 @@ I'm curious about **everything** in IT. I pick a topic, dive in, and turn what I
 
 </div>
 
+<img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="400">
+
 <div align="center">
 
 <p>
